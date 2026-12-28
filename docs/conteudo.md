@@ -1,15 +1,14 @@
 # Conteúdo do currículo (PT)
 
-Fonte única dos textos. Extraído de `Curriculo.pdf` e `Profile.pdf`. Os textos são um rascunho para o site: ajuste à vontade, sem mudar fatos.
+Fonte única dos textos. Extraído de `curriculo.pdf` e `perfil-linkedin.pdf`, em [`acervo/`](../acervo/README.md). Os textos são um rascunho para o site: ajuste à vontade, sem mudar fatos.
 
 ## Topo
 
+- **Foto:** [`acervo/foto-perfil.png`](../acervo/foto-perfil.png)
 - **Nome:** Gabriel Pantoja
-- **Cargo:** Senior Software Engineer · Tech Lead
+- **Cargo:** Senior Software Engineer · Back-end, Front-end, Mobile & Cloud
 - **Local:** São Paulo, Brasil
-- **Atual:** Tech Lead na NFQ, em projeto para o BBVA
-- **Frase (proposta):** "Arquiteto e lidero a construção de sistemas escaláveis, do back-end ao mobile."
-- **Destaque:** 10 anos em tecnologia (desde abril de 2016, incluindo estágio em TI)
+- **Frase:** "Foco em soluções escaláveis, integração entre sistemas e qualidade de código."
 
 ## Resumo
 
@@ -17,7 +16,9 @@ Engenheiro de Software e Tech Lead com experiência em desenvolvimento de sistem
 
 ## Conquistas
 
-Números do LinkedIn, todos aproximados. O site mantém o "~".
+Fora do site desde 28/12/2026; ficam aqui como registro.
+
+Números do LinkedIn, todos aproximados. Onde aparecerem, mantêm o "~".
 
 | Destaque | Conquista | Como | Onde |
 |---|---|---|---|
@@ -123,15 +124,25 @@ Da mais recente para a mais antiga.
 - Pós-graduação em Engenharia de Software — Estácio (2019–2020)
 - Bacharelado em Sistemas de Informação — Faculdade Estácio do Pará (2014–2018)
 
+## Idiomas
+
+Níveis do LinkedIn. São os idiomas que Gabriel fala, diferentes do seletor de idioma do site.
+
+| Idioma | Nível |
+|---|---|
+| Português | Nativo |
+| Espanhol | Profissional limitado |
+| Inglês | Elementar (curso imersivo em Dublin, 2022–2023) |
+
 ## Certificações e cursos
 
-- **Em destaque (LinkedIn):** Fundamentals of Kubernetes · AI for Developers: MCP Integration with Development Tools · AWS Fundamentals · Pre-MBA em IA para Negócios · Bradesco GenAI & Dados
-- **Outros (currículo):** DevOps · Cloud Fundamentals, Administration and Solution Architect · Engenharia de Software · Inteligência Artificial e Computacional · Business Intelligence · Soluções Tecnológicas Emergentes · Design Thinking · Chatbots · Networking
+Lista única no site. Fundamentals of Kubernetes · AI for Developers: MCP Integration with Development Tools · AWS Fundamentals · Pre-MBA em IA para Negócios · Bradesco GenAI & Dados · DevOps · Cloud Fundamentals, Administration and Solution Architect · Engenharia de Software · Inteligência Artificial e Computacional · Business Intelligence · Soluções Tecnológicas Emergentes · Design Thinking · Chatbots · Networking
 
 ## Contato
 
 - **E-mail:** gp_alves@outlook.com
 - **LinkedIn:** https://www.linkedin.com/in/gabriel-pantoja-software-engineer
+- **GitHub:** https://github.com/gabriel-pantoja
 
 ## Confirmado em 28/12/2026
 
@@ -144,6 +155,4 @@ Da mais recente para a mais antiga.
 
 ## A confirmar
 
-| Ponto | Enquanto não houver resposta |
-|---|---|
-| Mostrar no currículo o nível de idiomas falados? (LinkedIn: português nativo, espanhol profissional limitado, inglês elementar) | Não mostrar. O site terá o seletor PT, EN e ES |
+Nada pendente.

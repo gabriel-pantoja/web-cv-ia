@@ -2,30 +2,30 @@
 
 ## Onde estamos
 
-- **Fase atual:** 1 — Organização e fundamentos
-- **Feito:** documentação (plano, `CLAUDE.md`, conteúdo e design system)
-- **Próximo passo:** Gabriel revisar os documentos e pedir o início da fase 2. Nenhum código até lá
+- **Fase atual:** nenhuma: as 8 fases estão concluídas
+- **Feito:** fundação do front ([comandos](../web/CLAUDE.md)), conteúdo em português a página completa em texto, a cena 3D do topo, as animações, a constelação, as páginas em inglês e espanhol, o ícone, os metadados, a prévia do link, o sitemap e o `robots.txt`
+- **Próximo passo:** nada pendente nesta versão; ideias no [backlog](#6-backlog)
 
 Atualize este bloco e as caixas da fase ao concluir cada tarefa.
 
 ## 1. Visão geral
 
-Currículo web para recrutadores técnicos e pessoas de tecnologia, que mostra as conquistas em menos de 1 minuto e impressiona pelo visual 3D.
+Currículo web para recrutadores técnicos e pessoas de tecnologia, que mostra a trajetória em menos de 1 minuto e impressiona pelo visual 3D.
 
 **Stack:** Next.js (estático) · React Three Fiber · Tailwind 4 · TypeScript
 
 ## 2. Primeira versão (MVP)
 
-- Uma página com: topo com cena 3D, conquistas, experiência, competências, formação e contato
+- Uma página com: topo com cena 3D, experiência, competências, formação e contato
 - Português, inglês e espanhol
-- Contato por LinkedIn e e-mail
+- Contato por LinkedIn, GitHub e e-mail
 - Funciona no celular e no computador
 
 **Fora do MVP:** PDF para baixar, telefone ou WhatsApp, formulário de contato, blog, área administrativa, API e banco de dados.
 
 ## 3. Regras
 
-- O recrutador entende quem é Gabriel e vê os números sem precisar interagir.
+- O recrutador entende quem é Gabriel sem precisar interagir.
 - Todo número exibido é um que Gabriel consegue explicar numa entrevista.
 - O 3D enfeita e reforça; nunca é o único caminho para uma informação.
 - Os três idiomas têm o mesmo conteúdo. O português é o padrão.
@@ -42,13 +42,14 @@ Tomadas na entrevista de 28/12/2026.
 | Formato | Híbrido: cena no topo que reage à rolagem, conteúdo em texto | Impressiona sem atrapalhar a leitura |
 | Visual | Dark tech | Combina com o público técnico |
 | Idiomas | PT, EN e ES, sem biblioteca de tradução | Conteúdo pequeno e tipado |
-| Contatos | LinkedIn e e-mail | Evita expor o telefone |
+| Contatos | LinkedIn, GitHub e e-mail | Evita expor o telefone |
 | NEMAG | Sênior e depois Tech Lead, como no LinkedIn | Mostra a promoção |
-| Deploy | A decidir | |
+| Conquistas | Seção removida do site, a pedido (28/12/2026) | Decisão de Gabriel |
+| Publicação | Fora do plano | Gabriel decide quando for a hora; não perguntar antes |
 
 ### Versões de partida
 
-Consultadas no npm em 28/12/2026; ainda não instaladas.
+Consultadas no npm em 28/12/2026. Instalados `next`, `react`, `@react-three/fiber`, `three` e `motion`. O `drei` não foi necessário até agora.
 
 | Pacote | Versão |
 |---|---|
@@ -78,56 +79,53 @@ Skills em `.claude/skills/`, de terceiros, copiadas em 28/12/2026. Antes de atua
 Uma por vez. Fase com código só termina com a [definição de pronto](../CLAUDE.md#definição-de-pronto).
 
 #### Fase 1 — Organização e fundamentos
-- [x] Documentos do Organization movidos para `docs/reference/`
 - [x] `CLAUDE.md`, plano, [conteúdo](conteudo.md) e [design system](design-system.md)
-- [ ] Documentos revisados por Gabriel
+- [x] Documentos revisados por Gabriel
 - [x] Divergências entre os PDFs [confirmadas](conteudo.md#confirmado-em-28122026)
 - [x] `git init` com `main` e `dev`, e `.gitignore` com os PDFs
 - [x] Skills lidas e instaladas
 
 #### Fase 2 — Fundação do front
-- [ ] Projeto `web/` com export estático
-- [ ] TypeScript estrito, lint, formatação e testes
-- [ ] Tailwind com os tokens do design system
-- [ ] `web/CLAUDE.md` com os comandos
+- [x] Projeto `web/` com export estático
+- [x] TypeScript estrito, lint, formatação e testes
+- [x] Tailwind com os tokens do design system
+- [x] `web/CLAUDE.md` com os comandos
 
 #### Fase 3 — Conteúdo
-- [ ] Tipos do currículo em `content/`
-- [ ] `pt.ts` a partir de [conteudo.md](conteudo.md)
+- [x] Tipos do currículo em `content/`
+- [x] `pt.ts` a partir de [conteudo.md](conteudo.md)
 
 #### Fase 4 — Página sem 3D
-- [ ] Topo e navegação
-- [ ] Conquistas
-- [ ] Experiência
-- [ ] Competências
-- [ ] Formação e contato
-- [ ] Responsividade e acessibilidade
+- [x] Topo (com a foto otimizada) e navegação
+- [x] Conquistas
+- [x] Experiência
+- [x] Competências
+- [x] Formação e contato
+- [x] Responsividade e acessibilidade
 
 #### Fase 5 — Cena 3D do topo
-- [ ] Cena do sistema distribuído
-- [ ] Reação à rolagem e ao ponteiro
-- [ ] Alternativa estática (sem WebGL ou movimento reduzido) e versão leve no celular
+- [x] Cena do sistema distribuído
+- [x] Reação à rolagem e ao ponteiro
+- [x] Alternativa estática (sem WebGL ou movimento reduzido) e versão leve no celular
 
 #### Fase 6 — Animações e constelação
-- [ ] Entrada das seções e contagem dos números
-- [ ] Constelação 3D de competências (no celular, lista)
+- [x] Entrada das seções e contagem dos números
+- [x] Constelação 3D de competências (no celular, lista)
 
 #### Fase 7 — Idiomas
-- [ ] `en.ts` e `es.ts`, revisados por Gabriel
-- [ ] Rotas `/en` e `/es` e seletor de idioma
+- [x] `en.ts` e `es.ts`, revisados por Gabriel
+- [x] Rotas `/en` e `/es` e seletor de idioma
 
 #### Fase 8 — Acabamento
-- [ ] Desempenho e acessibilidade (metas do Lighthouse)
-- [ ] SEO, metadados e imagem de prévia do link
+- [x] Desempenho e acessibilidade (metas do Lighthouse)
+- [x] SEO, metadados e imagem de prévia do link
 
-#### Fase 9 — Deploy
-- [ ] Escolher onde publicar e se usa `pantoja.dev`
-- [ ] Publicar
+O projeto termina **pronto** ao fim da fase 8. A publicação fica fora do plano: Gabriel cuida quando for a hora.
 
 ## 6. Backlog
 
 Ideias fora do escopo da tarefa do momento. Cada item vira uma tarefa separada.
 
-- [ ] Seção de projetos ou link do GitHub
-- [ ] Foto profissional
-- [ ] PDF para baixar, gerado sem telefone
+- [ ] Seção de projetos (o link do GitHub já está no site)
+- [ ] Mostrar o resumo do [conteúdo](conteudo.md#resumo) na página (já está em `pt.ts`)
+- [ ] Página 404 própria: hoje é a padrão do Next, branca e em inglês

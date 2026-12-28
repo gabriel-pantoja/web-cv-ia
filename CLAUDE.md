@@ -8,17 +8,16 @@ Contexto global do Web CV. Aqui fica o que vale para o projeto inteiro.
 | [docs/project-plan.md](docs/project-plan.md) | Onde estamos, escopo, regras, decisões e fases |
 | [docs/conteudo.md](docs/conteudo.md) | Fonte única dos textos do currículo e das informações a confirmar |
 | [docs/design-system.md](docs/design-system.md) | Cores, fonte, componentes, seções, cena 3D, movimento e acessibilidade |
-| `docs/Curriculo.pdf`, `docs/Profile.pdf` | Material original (currículo e LinkedIn) |
+| [acervo/](acervo/README.md) | Material original: currículo, perfil do LinkedIn e foto. `docs/` fica só com documentos do projeto |
 | `.claude/skills/` | Guias de design, React/Next e Three.js, de terceiros. Este arquivo e o design system têm precedência |
-| `docs/reference/` | Documentos do projeto Organization, só como modelo de organização. **Não valem para este projeto** |
 
 ## Visão geral
 
-Web CV de Gabriel Pantoja: uma página, com visual 3D, para recrutadores técnicos e pessoas de tecnologia entenderem em menos de 1 minuto o que Gabriel já conquistou.
+Web CV de Gabriel Pantoja: uma página, com visual 3D, para recrutadores técnicos e pessoas de tecnologia entenderem em menos de 1 minuto a trajetória de Gabriel.
 
 ## Situação atual
 
-Fase de fundamentos: só documentação. **Não criar nem alterar código, instalar pacotes ou skills até Gabriel pedir.**
+A fase atual está no [plano](docs/project-plan.md#onde-estamos). **Começar uma fase nova, instalar skills ou sair do escopo só quando Gabriel pedir.**
 
 ## Stack
 
@@ -26,11 +25,12 @@ Next.js (export estático) · React 19 · React Three Fiber · drei · Three.js 
 
 `@react-three/fiber` 9 exige React >=19 <19.4: confira antes de atualizar o React.
 
-## Estrutura prevista
+## Estrutura
 
 ```
 web_cv/
-  docs/
+  acervo/                 # material original
+  docs/                   # documentos do projeto
   web/src/
     app/                  # rotas: / (PT), /en, /es
     content/              # tipos + pt.ts, en.ts, es.ts
@@ -40,7 +40,7 @@ web_cv/
     lib/
 ```
 
-A pasta `web/` ainda não existe.
+`lib/`, `components/`, `en` e `es` nascem quando tiverem conteúdo.
 
 ## Convenções
 
@@ -52,9 +52,10 @@ A pasta `web/` ainda não existe.
 
 ## Privacidade
 
-- O site mostra só LinkedIn e e-mail.
+- O site mostra só LinkedIn, GitHub e e-mail.
 - Telefone não aparece no site, no HTML gerado, nos metadados nem em arquivo versionado.
-- Os PDFs contêm o telefone: entram no `.gitignore` e nunca vão para `web/public/`.
+- Os PDFs contêm o telefone: ficam no `.gitignore` e nunca vão para `web/public/`.
+- O site não oferece PDF para baixar.
 
 ## Requisitos de qualidade
 
@@ -79,7 +80,7 @@ Para código, a partir da fase 2:
 4. O lint passa.
 5. O build funciona.
 
-Os comandos serão registrados em `web/CLAUDE.md` quando o projeto for criado.
+Os comandos estão em [web/CLAUDE.md](web/CLAUDE.md); `npm run check` roda tudo.
 
 Para documentação: links funcionam, fatos batem com os PDFs e o plano está atualizado.
 
@@ -88,6 +89,7 @@ Para documentação: links funcionam, fatos batem com os PDFs e o plano está at
 - Branches longas: `main` (estável) e `dev` (integração). Nunca commitar direto na `main` (exceção: o commit inicial).
 - `feature/*`, `bugfix/*`, `hotfix/*`, `docs/*` saem da `dev` e voltam para ela.
 - Commits curtos, explicando o porquê.
+- O repositório no GitHub é público ([web-cv-ia](https://github.com/gabriel-pantoja/web-cv-ia), branch `master`): commit e envio só quando Gabriel pedir.
 
 ## Limites de escopo
 

@@ -27,16 +27,6 @@ npx playwright install chromium   # só na primeira vez
 npm run check
 ```
 
-## Publicação
-
-Gere o site com o endereço real e envie o conteúdo de `web/out/` para a hospedagem:
-
-```sh
-SITE_URL=https://seu-dominio npm run build
-```
-
-Sem `SITE_URL`, a prévia do link aponta para `localhost` e o sitemap sai vazio.
-
 ## Estrutura
 
 | Caminho | Conteúdo |

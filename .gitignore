@@ -1,0 +1,17 @@
+# Contêm o telefone: nunca versionar
+*.pdf
+
+# Ambiente local
+.DS_Store
+.env
+.env*.local
+.claude/settings.local.json
+
+# Projeto web
+node_modules/
+.next/
+out/
+coverage/
+test-results/
+playwright-report/
+*.tsbuildinfo
